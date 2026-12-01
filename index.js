@@ -140,7 +140,7 @@ async function demoAsyncAwait() {
 }
 
 // ============================================================================
-// GỌI HÀM CHẠY DEMO (BỎ COMMENT HÀM BẠN MUỐN CHẠY THỬ)
+// GỌI HÀM CHẠY DEMO 
 // ============================================================================
 // demoBasicAsync();
 // demoNonBlockingServer();
